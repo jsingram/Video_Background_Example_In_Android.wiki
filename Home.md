@@ -18,6 +18,10 @@ https://romannurik.github.io/AndroidAssetStudio/icons-launcher.html
 **Easy Logo Generator**
 https://www.designevo.com
 
+<img class="" src="https://ingramintegrations.net/blog/wp-content/uploads/2018/02/logo.jpg" width="125" height="125" />
+
+The logo above was used in my YouTube tutorial.  Logo was made with <a title="Free Online Logo Maker" href="https://www.designevo.com/">DesignEvo</a> To see how their system works, check out their YouTube video:<a href="https://youtu.be/mpb9m9UJ2Ys">Make a Logo for Free with 3000+ Customizable Logo Templates</a>
+
 ## **Want to suggest a tutorial? **
 Use my Google Form: https://goo.gl/ngqLxN
 
